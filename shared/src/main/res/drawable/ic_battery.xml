@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1881"
+    android:viewportHeight="1881">
+
+    <!-- Center the 1254-square artwork in the 72dp visible area of the adaptive layer. -->
+    <group
+        android:translateX="313.5"
+        android:translateY="313.5">
+        <path
+            android:fillColor="#00F6C3"
+            android:pathData="M440,568H814V755H440Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="
+                M537,298V238.5A22.5,22.5 0,0 1,559.5 216H694.5A22.5,22.5 0,0 1,717 238.5V298
+                H781A80.5,80.5 0,0 1,861.5 378.5V931A80.5,80.5 0,0 1,781 1011.5
+                H473A80.5,80.5 0,0 1,392.5 931V378.5A80.5,80.5 0,0 1,473 298Z
+                M473,347H781A32,32 0,0 1,813 379V931A32,32 0,0 1,781 963
+                H473A32,32 0,0 1,441 931V379A32,32 0,0 1,473 347Z" />
+        <path
+            android:fillColor="#FFDC00"
+            android:pathData="M879,546H981.5V577.5H879Z M879,737H981.5V768.5H879Z" />
+    </group>
+</vector>

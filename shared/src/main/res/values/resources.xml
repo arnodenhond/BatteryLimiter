@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name" translatable="false">Battery Limiter</string>
+    <color name="icon_background">#020421</color>
+    <item type="mipmap" name="ic_launcher_round">@mipmap/ic_launcher</item>
+</resources>

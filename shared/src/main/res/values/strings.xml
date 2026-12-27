@@ -1,0 +1,18 @@
+<resources>
+    <string name="monitor_channel">Monitoring</string>
+    <string name="alert_channel">Battery alerts</string>
+    <string name="monitoring">Monitoring battery level</string>
+    <string name="stop_monitoring">Stop monitoring</string>
+    <string name="silence">Silence</string>
+    <string name="connect">Connect charger</string>
+    <string name="disconnect">Disconnect charger</string>
+    <string name="battery_percent">Battery at %1$d%%</string>
+    <string name="percent">%1$d%%</string>
+    <string name="minimum">Minimum</string>
+    <string name="maximum">Maximum</string>
+    <string name="blocked">Notifications are blocked. Battery Limiter can’t monitor or alert you.</string>
+    <string name="open_settings">Notification settings</string>
+    <string name="settings_unavailable">Open Settings and enable notifications for Battery Limiter.</string>
+    <string name="monitor_failed">Monitoring couldn’t start. Reopen Battery Limiter to retry.</string>
+    <string name="storage_error">Couldn’t access battery settings. Reopen Battery Limiter to retry.</string>
+</resources>
